@@ -1,1 +1,21 @@
 @import "tailwindcss";
+
+:root {
+  --primary-color: #6fcf97;
+  --secondary-color: #1f7a4d;
+  --base: #f9fbfa;
+}
+
+body {
+  background-color: #f9fbfa;
+}
+.signin-btn {
+  padding: 5px 35px;
+  border-radius: 1em;
+  background-color: #6fcf97;
+  color: #fff;
+  transition: 0.1s;
+}
+.signin-btn:hover {
+  background-color: #3fb13f;
+}
